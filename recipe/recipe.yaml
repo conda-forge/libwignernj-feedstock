@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.8.0"
+  version: "0.9.0"
 
 package:
   name: libwignernj
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://github.com/susilehtola/libwignernj/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: 7220cea92652040d6456aba92ff151124d9c69ce8695840490c18dd25a0da80c
+  sha256: 0a5d1d0470ae9412669b484945efed5bdc4be2015f5d5388ea35e1e1c42cb683
 
 build:
-  number: 1
+  number: 0
   script:
     - if: unix
       then: |
